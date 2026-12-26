@@ -1,0 +1,14 @@
+URUCHOMIENIE (GitHub Pages, bezpłatnie)
+1. Załóż konto na github.com i utwórz PUBLICZNE repozytorium.
+2. Wgraj wszystkie pliki z tego archiwum (rozpakowane). NIE wgrywaj schematów ani paczek.
+3. Settings > Pages > Deploy from a branch > main, folder / (root) > Save.
+4. Po kilku minutach otwórz podany adres.
+
+INSTALACJA (pierwsze uruchomienie wymaga internetu)
+- Windows / Android: Chrome lub Edge > "Zainstaluj aplikację" lub "Dodaj do ekranu głównego".
+- iPhone / iPad: Safari > Udostępnij > "Do ekranu początkowego". Paczkę wczytaj już w zainstalowanej aplikacji.
+
+PRACA
+- Administrator: Dodaj PDF, potem Eksportuj paczkę, plik umieść na wspólnym dysku.
+- Użytkownik: pobierz paczkę na urządzenie, Wczytaj paczkę.
+- Komentarze: użytkownik eksportuje paczkę i przekazuje administratorowi, który wybiera "Dołącz komentarze", a potem eksportuje nową.
